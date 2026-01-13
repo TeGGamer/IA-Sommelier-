@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CerveceriaIA.Application\CerveceriaIA.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+
+    <PackageReference Include="Microsoft.SemanticKernel" Version="1.18.0" />
+    <PackageReference Include="Microsoft.SemanticKernel.Connectors.Ollama" Version="1.18.0-alpha" />
+    <PackageReference Include="Microsoft.SemanticKernel.Connectors.Pinecone" Version="1.18.0-preview" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoWarn>$(NoWarn);NU1605;SKEXP0001;SKEXP0020;SKEXP0070</NoWarn>
+  </PropertyGroup>
+
+</Project>
